@@ -38,11 +38,12 @@ function UserSection({ user, onLogout }) {
         <div className="avatar">{getInitials(user.name)}</div>
         <div>
           <div className="user-name">{user.name.split(' ')[0]}</div>
-          <div className="user-plan">FlowState Free</div>
+          <div className="user-plan">FlowState</div>
         </div>
       </div>
       <div className="logout-btn" onClick={onLogout}>
-        ⎋ Sair da conta
+        <span className="logout-icon">⎋</span>
+        Sair da conta
       </div>
     </div>
   )
